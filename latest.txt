@@ -1,0 +1,10 @@
+bouncelab-update 1
+edition public
+version 0.60.1
+file BounceLab-0.60.1.zip
+size 3675190
+sha256 90047f56cdbdbefdd95ed5e521ef97161a45d2061605804c44b145f17a0330fc
+note The first public version
+note It updates itself from now on
+note Free to use, not to be altered: LICENSE.txt
+signature 2888a1efde40cdb883a30857d1c88b13c3f70c470cb0941be75b58604d633e6709da1e312a3fc9b28c9c87c47ea6762b063dcb0a82de55176f1549d3e50dd220

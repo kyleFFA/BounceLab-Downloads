@@ -1,2 +1,3 @@
-# Auto detect text files and perform LF normalization
-* text=auto
+# latest.txt is signed as it is, letter for letter; a zip is never text
+* -text
+*.md text
