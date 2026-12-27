@@ -1,10 +1,10 @@
 bouncelab-update 1
 edition public
-version 0.60.1
-file BounceLab-0.60.1.zip
-size 3675190
-sha256 90047f56cdbdbefdd95ed5e521ef97161a45d2061605804c44b145f17a0330fc
-note The first public version
-note It updates itself from now on
-note Free to use, not to be altered: LICENSE.txt
-signature 2888a1efde40cdb883a30857d1c88b13c3f70c470cb0941be75b58604d633e6709da1e312a3fc9b28c9c87c47ea6762b063dcb0a82de55176f1549d3e50dd220
+version 0.61.2
+file BounceLab-0.61.2.zip
+size 6853372
+sha256 28b3fc06cdaf8214907d08d5ee0822a782dfe2607921b9cad185d598e55665b0
+note A new look: glowing soda, glass and armour, like it's 2004
+note Slower PC? STYLE page, Effects: Light
+note Mouse clicks work in the menu again
+signature da0c6b543851e02b4f460b315bd7328f47af32728a5c852bc1ad9af493371e6a83b8270b7473634aabb1ecb5b9c7ddb912ab9a2310a1f9657d78e8b38e870ab6
