@@ -1,10 +1,11 @@
 bouncelab-update 1
 edition public
-version 0.61.2
-file BounceLab-0.61.2.zip
-size 6853372
-sha256 28b3fc06cdaf8214907d08d5ee0822a782dfe2607921b9cad185d598e55665b0
-note A new look: glowing soda, glass and armour, like it's 2004
-note Slower PC? STYLE page, Effects: Light
-note Mouse clicks work in the menu again
-signature da0c6b543851e02b4f460b315bd7328f47af32728a5c852bc1ad9af493371e6a83b8270b7473634aabb1ecb5b9c7ddb912ab9a2310a1f9657d78e8b38e870ab6
+version 0.63.0
+file BounceLab-0.63.0.zip
+size 6878652
+sha256 6511932b4140e19fc73c1ba8ac99b4b4ea9f795b14ae45b509a220c7239b7d96
+note Slants throw you off the slope, as in Halo 2
+note Remove boundaries: also Return to Battlefield and deletion
+note Halo 2 look-down limit and Slant aim: on the BOUNCE page
+note Hiding the HUD works fully in Halo 4 and Halo 2A
+signature 4d38826654041e25d02df7c115b7c996e05a21fb5c4a9db0b193b743d31fe7412842ec3cc40304be3cf7945cb3c4b7543d3674a2a8b4a1d71feac12ee91d149f
